@@ -24,13 +24,13 @@ Loading every installed skill into one chat sounds simple and works badly. Dozen
 ### With the skills CLI (recommended)
 
 ```bash
-npx skills add <your-github-username>/all-skill
+npx skills add jigneshis/all-skill
 ```
 
 Add `-g` to install globally so it works in every project:
 
 ```bash
-npx skills add <your-github-username>/all-skill -g
+npx skills add jigneshis/all-skill -g
 ```
 
 Works with Claude Code, Antigravity, Cline, Cursor, Codex, Gemini CLI, OpenCode, GitHub Copilot and Windsurf. Use `--agent <name>` to target one.
